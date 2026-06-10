@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Neerajraj Kumar | Admission Advisor - Path to Bright Future</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f5f7fc 0%, #eef2f9 100%);
+      color: #1e293b;
+      overflow-x: hidden;
+    }
+
+    /* custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #e2e8f0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2563eb;
+      border-radius: 10px;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 1.5rem 2rem 3rem;
+    }
+
+    /* header / navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      background: white;
+      padding: 0.8rem 2rem;
+      border-radius: 60px;
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+      margin-bottom: 2rem;
+      position: sticky;
+      top: 1rem;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.95);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-icon {
+      background: #1e40af;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.3rem;
+    }
+    .logo-text h2 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .logo-text p {
+      font-size: 0.7rem;
+      color: #2563eb;
+      font-weight: 600;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #334155;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      color: #2563eb;
+    }
+    .contact-btn {
+      background: #2563eb;
+      color: white !important;
+      padding: 0.5rem 1.2rem;
+      border-radius: 40px;
+    }
+
+    /* hero section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+      background: white;
+      border-radius: 2rem;
+      padding: 2rem 2rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 20px 35px -10px rgba(0,0,0,0.05);
+    }
+    .hero-content {
+      flex: 1.2;
+    }
+    .badge {
+      background: #dbeafe;
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: #1e40af;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.2;
+      margin-bottom: 0.8rem;
+    }
+    .highlight {
+      color: #2563eb;
+    }
+    .tagline {
+      font-size: 1rem;
+      color: #475569;
+      margin-bottom: 1.5rem;
+      border-left: 3px solid #2563eb;
+      padding-left: 1rem;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+    .stat-hero span {
+      font-size: 1.5rem;
+      font-weight: 800;
+      display: block;
+      color: #1e40af;
+    }
+    .hero-image {
+      flex: 0.8;
+      text-align: center;
+      background: linear-gradient(145deg, #eef2ff, #ffffff);
+      border-radius: 2rem;
+      padding: 1rem;
+    }
+    .advisor-img {
+      width: 220px;
+      border-radius: 50%;
+      box-shadow: 0 20px 30px -10px rgba(37,99,235,0.2);
+      border: 4px solid white;
+    }
+    .phone-number {
+      background: #f1f5f9;
+      padding: 0.8rem 1.2rem;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 1rem;
+      font-weight: 700;
+      color: #1e40af;
+    }
+
+    /* services / courses grid */
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin: 2rem 0 1.5rem;
+      text-align: center;
+      color: #0f172a;
+    }
+    .section-title span {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .course-card {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      text-align: center;
+      transition: 0.25s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+      border: 1px solid #e2e8f0;
+    }
+    .course-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px -12px rgba(37,99,235,0.15);
+      border-color: #bfdbfe;
+    }
+    .course-icon {
+      background: #dbeafe;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 20px;
+      margin: 0 auto 1rem;
+      font-size: 1.8rem;
+      color: #2563eb;
+    }
+    .course-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+    .course-list {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 0.8rem;
+      line-height: 1.5;
+    }
+    .badge-approval {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 0.7rem;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      margin-top: 0.7rem;
+    }
+
+    /* special cards row */
+    .features-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      justify-content: center;
+      margin: 2rem 0;
+    }
+    .feature-item {
+      background: white;
+      border-radius: 2rem;
+      padding: 1rem 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+      border: 1px solid #e2e8f0;
+    }
+    .feature-item i {
+      font-size: 1.5rem;
+      color: #2563eb;
+    }
+
+    /* CTA banner */
+    .cta-banner {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      border-radius: 2rem;
+      padding: 2rem;
+      text-align: center;
+      color: white;
+      margin: 2.5rem 0;
+    }
+    .cta-banner h3 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+    .cta-banner .phone-big {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin: 1rem 0;
+    }
+    .whatsapp-btn {
+      background: #25D366;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.8rem 2rem;
+      border-radius: 60px;
+      font-weight: 700;
+      color: white;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    /* admission process */
+    .process-steps {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    .step {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 1.2rem;
+      text-align: center;
+      width: 180px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .step-num {
+      background: #2563eb;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 30px;
+      color: white;
+      font-weight: bold;
+      margin: 0 auto 0.8rem;
+    }
+
+    /* footer */
+    footer {
+      text-align: center;
+      padding: 2rem 0 0.5rem;
+      color: #64748b;
+      font-size: 0.8rem;
+      border-top: 1px solid #e2e8f0;
+      margin-top: 3rem;
+    }
+
+    /* contact section */
+    .contact-form-section {
+      background: white;
+      border-radius: 2rem;
+      padding: 2rem;
+      margin: 2rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+    .contact-info {
+      flex: 1;
+    }
+    .contact-form {
+      flex: 1;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 1rem;
+      font-family: inherit;
+    }
+    .submit-btn {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 2rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (max-width: 760px) {
+      .container { padding: 1rem; }
+      .navbar { flex-direction: column; text-align: center; }
+      .hero { flex-direction: column; text-align: center; }
+      .tagline { border-left: none; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Navigation -->
+  <div class="navbar">
+    <div class="logo">
+      <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="logo-text">
+        <h2>ADMISSION WALLA</h2>
+        <p>By Neeraj Kumar</p>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#admission">Admission</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="contact-btn">Consult Now</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div id="home" class="hero">
+    <div class="hero-content">
+      <div class="badge"><i class="fas fa-star-of-life"></i> DIRECT ADMISSION SPECIALIST</div>
+      <h1>Path to <span class="highlight">Bright Future</span> <br> with Neeraj Kumar</h1>
+      <div class="tagline">Your trusted admission consultant for Medical, Engineering, Management & more</div>
+      <div class="hero-stats">
+        <div class="stat-hero"><span>500+</span> Students Placed</div>
+        <div class="stat-hero"><span>25+</span> Partner Colleges</div>
+        <div class="stat-hero"><span>3+</span> Years Experience</div>
+      </div>
+      <div class="phone-number">
+        <i class="fas fa-phone-alt"></i> Call / WhatsApp: 6209428075
+        <i class="fab fa-whatsapp" style="color:#25D366;"></i>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img class="advisor-img" src="C:\Users\HP\Downloads\WhatsApp Image 2026-06-08 at 4.04.30 PM.jpeg" alt="Neeraj Kumar Advisor">
+      <p style="margin-top: 12px; font-weight: 600;">CONSULT WITH NEERAJ KUMAR <br> <strong style="color:#2563eb;">6209428075</strong></p>
+    </div>
+  </div>
+
+  <!-- Courses Section -->
+  <div id="courses">
+    <div class="section-title">Explore <span>Courses & Programs</span> <i class="fas fa-book-open"></i></div>
+    <div class="courses-grid">
+      <!-- Medical & Nursing -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-hospital-user"></i></div>
+        <h3>MEDICAL & HEALTH SCIENCES</h3>
+        <div class="course-list">B.Sc Nursing • GNM • ANM • Paramedical •MBBS •BDS •BAMS •BHMS •BPT •Pharmacy •BMLT/DMLT</div>
+        <div class="badge-approval">PCI,INC Approved Available</div>
+      </div>
+      <!-- Engineering -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-microchip"></i></div>
+        <h3>ENGINEERING & TECHNOLOGY</h3>
+        <div class="course-list">B.Tech/BE • Polytechnic • M.Tech/ME •Diploma(Polytechnic) •BCA/MCA •B.Sc •Computer Hardware & Networking •Cyber Security</div>
+        <div class="badge-approval">AICTE Direct Admission</div>
+      </div>
+      <!-- Management -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>MANAGEMENT & COMMERCE</h3>
+        <div class="course-list">BBA • MBA • PGDM •B.Com/M.Com •CA/CMA/CS •Hotel Management •Retail Management •Business Analytics</div>
+      </div>
+      <!-- Pharmacy PCI Approved -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-capsules"></i></div>
+        <h3>PHARMACY (PCI APPROVED)</h3>
+        <div class="course-list">D.Pharma • B.Pharma • M.Pharma</div>
+        <div class="badge-approval">PCI Approved</div>
+      </div>
+      <!-- Education -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-chalkboard-user"></i></div>
+        <h3>EDUCATION & TEACHER TRAINING</h3>
+        <div class="course-list">B.Ed • D.El.Ed • JBT •M.Ed •B.P.Ed/M.P.Ed •Diploma in Education</div>
+      </div>
+      <!-- Art, Humanities & Social Sciences -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-credit-card"></i></div>
+        <h3>ARTS, HUMANITIES & SOCIAL SCIENCES</h3>
+        <div class="course-list">•BA/MA(All Subjects) •BFA/MPA •BJMC/MJMC •Political Science,
+		Sociology,Economics,History,
+		Psychology,Geography,etc</div>
+      </div>
+	  <!-- Law & Legal Studies -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-credit-card"></i></div>
+        <h3>LAW & LEGAL STUDIES</h3>
+        <div class="course-list">•LLB •BALLB •LLM •Diploma in Cyber Law,Corporate Law,IPR</div>
+      </div>
+	  <!-- Agriculture & Allisd Sciences -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-credit-card"></i></div>
+        <h3>AGRICULTURE & ALLISD SCIENCES</h3>
+        <div class="course-list">B.Sc/M.Sc Agriculture •Horticulture,Pervarry, Dairy Technology,etc.</div>
+      </div>
+	  <!-- Student Credit Card -->
+      <div class="course-card">
+        <div class="course-icon"><i class="fas fa-credit-card"></i></div>
+        <h3>STUDENT CREDIT CARD</h3>
+        <div class="course-list">Education Loan Assistance • Easy EMI Options</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features Row: APPROVED ASSISTANCE SUPPORT -->
+  <div class="features-row">
+    <div class="feature-item"><i class="fas fa-check-circle"></i> <span>APPROVED</span></div>
+    <div class="feature-item"><i class="fas fa-headset"></i> <span>ASSISTANCE</span></div>
+    <div class="feature-item"><i class="fas fa-handshake"></i> <span>SUPPORT</span></div>
+    <div class="feature-item"><i class="fas fa-id-card"></i> <span>STUDENT CREDIT CARD AVAILABLE</span></div>
+  </div>
+
+  <!-- Direct Admission Banner -->
+  <div class="cta-banner">
+    <h3>🎓 DIRECT ADMISSION 2026 - 2027</h3>
+    <p>Limited Seats | Top Colleges | No Donation</p>
+    <div class="phone-big"><i class="fas fa-phone-alt"></i> 6209428075</div>
+    <a href="https://wa.me/916209428075" class="whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+  </div>
+
+  <!-- Admission Process + benefits -->
+  <div class="section-title">How <span>Admission Works</span> <i class="fas fa-stairs"></i></div>
+  <div class="process-steps">
+    <div class="step"><div class="step-num">1</div> Counseling & Course Selection</div>
+    <div class="step"><div class="step-num">2</div> Document Verification</div>
+    <div class="step"><div class="step-num">3</div> Direct Admission Letter</div>
+    <div class="step"><div class="step-num">4</div> Fee & Credit Card Support</div>
+  </div>
+
+  <!-- Additional courses list from original design: Medical, Edu, Eng, Management, Pharma -->
+  <div class="section-title">Why <span>Choose Neeraj Kumar?</span></div>
+  <div class="features-row" style="background:#f8fafc; border-radius: 2rem; padding: 1.5rem;">
+    <div class="feature-item"><i class="fas fa-trophy"></i> 100% Transparency</div>
+    <div class="feature-item"><i class="fas fa-clock"></i> Fast Processing</div>
+    <div class="feature-item"><i class="fas fa-building"></i> Top Colleges Pan India</div>
+    <div class="feature-item"><i class="fas fa-rupee-sign"></i> Scholarship Guidance</div>
+  </div>
+
+  <!-- Contact & Consultation -->
+  <div id="admission" class="contact-form-section">
+    <div class="contact-info">
+      <h2 style="color:#0f172a;">📞 Consult with Neeraj Kumar</h2>
+      <p style="margin: 1rem 0;">Get personalized admission guidance for Medical, Engineering, Pharmacy, Management & more. <strong>Session 2026-27</strong></p>
+      <div style="background:#eef2ff; padding: 1rem; border-radius: 1.5rem;">
+        <p><i class="fas fa-phone-alt"></i> <strong>Call / WhatsApp:</strong> <span style="font-size: 1.4rem; font-weight:800;">6209428075</span></p>
+        <p><i class="fas fa-envelope"></i> admissionwalla2025@gmail.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Konaila, Dalsinghsarai, Samastipur, Bihar-848114(Online Support Worldwide)</p>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3>Request a Callback</h3>
+      <input type="text" placeholder="Your Name" id="userName">
+      <input type="tel" placeholder="Mobile Number" id="userPhone">
+      <select id="courseInterest" style="padding:0.8rem; border-radius:1rem; width:100%; margin-bottom:1rem;">
+        <option>Select Course</option>
+        <option>Medical / Nursing</option>
+        <option>Engineering</option>
+        <option>Management (BBA/MBA)</option>
+        <option>Pharmacy</option>
+        <option>Education (B.Ed/D.El.Ed)</option>
+      </select>
+      <button class="submit-btn" id="submitFormBtn"><i class="fas fa-paper-plane"></i> Submit & Get Call</button>
+      <p style="font-size:0.7rem; margin-top: 1rem;">*Our admission expert will contact you shortly</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Neeraj Kumar - Admission Walla | Direct Admission Specialist | Student Credit Card Assistance</p>
+    <p><i class="fas fa-shield-alt"></i> UGC,AICTE,INC,PCI,BCI Approved | Trusted by 500+ Students | Path to Bright Future</p>
+    <p style="margin-top: 10px;">📞 6209428075 | Session 2026-2027</p>
+  </footer>
+</div>
+
+<script>
+  // smooth scroll for nav links
+  document.querySelectorAll('.nav-links a, .contact-btn, .whatsapp-btn').forEach(anchor => {
+    if(anchor.getAttribute('href') && anchor.getAttribute('href').startsWith('#')) {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if(targetId === '#') return;
+        const targetElement = document.querySelector(targetId);
+        if(targetElement) {
+          e.preventDefault();
+          targetElement.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    }
+  });
+
+  // Contact form submission (simulate)
+  const submitBtn = document.getElementById('submitFormBtn');
+  if(submitBtn) {
+    submitBtn.addEventListener('click', () => {
+      const name = document.getElementById('userName').value.trim();
+      const phone = document.getElementById('userPhone').value.trim();
+      const course = document.getElementById('courseInterest').value;
+      if(!name || !phone) {
+        alert("❌ Please enter your name and phone number to get admission assistance.");
+        return;
+      }
+      if(phone.length < 10) {
+        alert("📞 Please enter a valid mobile number."); 
+        return;
+      }
+      alert(`✅ Thank you ${name}! Admission expert Neeraj Kumar will call you on ${phone} within 2 hours for ${course} admission guidance. You can also WhatsApp on 6209428075.`);
+      document.getElementById('userName').value = '';
+      document.getElementById('userPhone').value = '';
+    });
+  }
+
+  // Any additional interactivity: phone click to call (mobile)
+  const phoneNumbers = document.querySelectorAll('.phone-number, .phone-big');
+  phoneNumbers.forEach(el => {
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', () => {
+      window.location.href = 'tel:6209428075';
+    });
+  });
+
+  // dynamic floating effect for CTA 
+  const ctaDiv = document.querySelector('.cta-banner');
+  if(ctaDiv) {
+    setInterval(() => {
+      ctaDiv.style.transform = "scale(1.01)";
+      setTimeout(() => { ctaDiv.style.transform = "scale(1)"; }, 300);
+    }, 4000);
+  }
+  
+  // small console greeting
+  console.log("%c🚀 Neeraj Kumar - Admission Advisor | Direct Admission 2026-27 | Call 6209428075", "color: #2563eb; font-weight: bold;");
+</script>
+</body>
+</html>
